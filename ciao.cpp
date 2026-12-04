@@ -3,6 +3,6 @@ using namespace std;
 
 int main(){
     cout << "Ciao Mondo!" << endl;
-    cout << "Ciao Marco e Anna" << endl;
+    cout << "Ciao Marco" << endl;
     return 0;
 }
